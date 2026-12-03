@@ -1,5 +1,5 @@
 <h1 align="center">
-  <img src="https://img.icons8.com/?size=100&id=122502&format=png&color=000000" width="100" height="100" align="absmiddle" /> Library
+  <img src="https://img.icons8.com/?size=100&id=23664&format=png&color=000000" width="50" height="50" align="absmiddle" /> Library
 </h1>
 
 ## Feature
