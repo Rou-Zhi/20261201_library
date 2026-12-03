@@ -1,6 +1,6 @@
-<h3 align="center">
-  <img src="https://img.icons8.com/?size=100&id=122502&format=png&color=000000" width="20" height="20" /> Library
-</h3>
+<h1 align="center">
+  <img src="https://img.icons8.com/?size=100&id=122502&format=png&color=000000" width="40" height="40" /> Library
+</h1>
 
 ## Feature
 
